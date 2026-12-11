@@ -1,0 +1,21 @@
+{
+  "version": "0.14.1",
+  "apk_bytes": 96516299,
+  "base_installed_bytes": 503697611,
+  "apk_sha256": "762bd75b101660f74bd84193173bc8807aa07c68727d1299745fe5c30b94eb5c",
+  "validated": [
+    "TypeScript",
+    "Android build and same signing certificate",
+    "runtime error retains 3D",
+    "actual WebGL lose/restore extension retains 3D",
+    "60 Hz and 120 Hz scheduler inputs yield 180 submitted frames per 3 simulated seconds",
+    "Canvas fallback only for unavailable WebGL",
+    "jurisdiction selection and theme",
+    "PDF reading and translation mock regression"
+  ],
+  "not_validated": [
+    "vivo X200 actual frame rate",
+    "vivo X200 GPU stability",
+    "on-device installed usage"
+  ]
+}
